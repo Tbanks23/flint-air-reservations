@@ -1,0 +1,24 @@
+{
+  "name": "flintair",
+  "version": "1.0.0",
+  "description": "Flint Air regional reservation desk",
+  "main": "server.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node --env-file-if-exists=.env --test tests/*.test.js",
+    "start": "node --env-file-if-exists=.env server.js",
+    "setup": "node --env-file-if-exists=.env setup.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "mysql2": "^3.24.6"
+  },
+  "engines": {
+    "node": ">=22.9"
+  }
+}

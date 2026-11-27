@@ -1,0 +1,4 @@
+Demo flights and classroom accounts are ready.
+[{"id":1,"flight_id":1,"aircraft_id":1,"leaves_at":"2026-12-04 14:00:00","arrives_at":"2026-12-04 15:00:00","fare_cents":7950,"number":"FL101","origin":"ABY","destination":"SAV","capacity":12,"available":12},{"id":2,"flight_id":2,"aircraft_id":2,"leaves_at":"2026-12-04 16:00:00","arrives_at":"2026-12-04 17:00:00","fare_cents":6500,"number":"FL208","origin":"ABY","destination":"ATL","capacity":8,"available":8}]{"ref":"DD74C3C3D9E4"}[
+  { ref: 'DD74C3C3D9E4', full_name: 'River Demo', amount_cents: 7950 }
+]
