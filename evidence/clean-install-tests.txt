@@ -1,0 +1,21 @@
+Demo flights and classroom accounts are ready.
+Demo flights and classroom accounts are ready.
+✔ F01 integer cents and invalid fare inputs (0.718658ms)
+✔ T01 registration, duplicate email and required credentials (334.819018ms)
+✔ T02 valid login, incorrect password, logout and access checks (111.408307ms)
+✔ T03 search route, invalid date, empty results and departure details (9.460625ms)
+✔ T04 multiple passengers, exact fare and owner-only lookup (12.80833ms)
+✔ T05 simultaneous requests produce exactly one seat assignment (8.052834ms)
+✔ T06 failed group booking rolls back all writes (18.942145ms)
+✔ T07 cancellation releases seats and reverses payment once (10.334038ms)
+✔ T08 admin CRUD, foreign keys and schedule validation (22.636257ms)
+✔ T09 full departure, integrity constraints and fare history (15.052187ms)
+✔ T10 real Node restart preserves bookings and requires fresh login (163.559094ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 835.501786

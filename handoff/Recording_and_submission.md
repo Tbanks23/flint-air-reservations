@@ -1,6 +1,6 @@
 # Record the Flint Air demonstration
 
-Use this as a speaking outline. Follow the order below, with the program already open. Before recording, replace the evaluation prompts with what the three participants actually said and did. Keep the .env file and real account information off screen.
+Flint_Air_Walkthrough.mp4 is a silent screen recording of the customer and admin tasks. You can use it as footage in your own narrated presentation. Use this as a speaking outline. Follow the order below, with the program already open. Before recording, replace the evaluation prompts with what the three participants actually said and did. Keep the .env file and real account information off screen.
 
 1. **Introduce yourself.** “My name is Tyjah Banks. My project is Flint Air, a fictional Georgia airline reservation system. I’ll book two people from Albany to Savannah and show what happens to their seats when I cancel.”
 2. **Problem and scope.** Open Problem_Definition.docx. Explain why two passengers should never receive the same seat. Describe the one-departure group booking and simulated payment.
@@ -22,15 +22,7 @@ WHERE b.ref='PASTE_REFERENCE_HERE';
 
 - Have three people complete the worksheet in Test_and_Evaluation.docx. Include their actual feedback, your response and a retest if you change anything.
 - Record yourself with the running app and database visible. Upload the video to YouTube as public or unlisted and verify the link opens.
-- Use a new repository under Tbanks23 named **flint-air-reservations**. To publish from the included history, extract the ZIP. From its top folder use the commands below. Create the empty GitHub repository first, without a starter README. Use your own GitHub login.
-- Add the two live URLs to Links.txt, your separate resume and the submission message. Copy the completed reports and Links.txt into the cloned repo, commit them, and push main. Keep the release tags. Rebuild the submission ZIP with the updated reports and links. The resume is submitted separately.
+- The GitHub repository is https://github.com/Tbanks23/flint-air-reservations. Check that your instructor can open it. The ZIP also includes the three local release snapshots in FlintAir-history.bundle.
+- Add your actual YouTube URL to Links.txt, your separate resume and the submission message. Replace the evaluation report with the completed copy, update the repository and rebuild the ZIP with your final materials.
 - Address the message to Dr. Owor. Suggested wording: “Hi Dr. Owor, attached are my Flint Air project ZIP and updated resume. My GitHub repository is [link], and my recorded presentation is [link]. Thank you, Tyjah Banks.”
 
-~~~sh
-git clone FlintAir-history.bundle FlintAir-publish
-cd FlintAir-publish
-git remote rename origin archive
-git remote add origin https://github.com/Tbanks23/flint-air-reservations.git
-git push -u origin main
-git push origin --tags
-~~~
