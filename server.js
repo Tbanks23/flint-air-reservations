@@ -1,6 +1,8 @@
 const http=require('node:http'), path=require('node:path'), fs=require('node:fs');
 const {pool}=require('./db');
 const {search,detail,book,fail}=require('./bookings');
+const {current,required,auth}=require('./auth');
+const {trips,cancel}=require('./trips');
 const types={'.html':'text/html','.css':'text/css','.js':'text/javascript'};
 async function body(req){
   let s='';for await(const chunk of req){s+=chunk;if(s.length>30000) fail('Form too large.',413);}
@@ -8,10 +10,17 @@ async function body(req){
 }
 async function api(req,res,url){
   const p=url.pathname, method=req.method;
+  if(p==='/api/me') return current(req);
+  if(/^\/api\/(login|logout|register)$/.test(p)&&method==='POST') return auth(p.slice(5),req,res,await body(req));
+  if(p==='/api/trips'&&method==='GET') return trips(required(req),null);
+  if(/^\/api\/trips\/[a-f0-9]{12}$/i.test(p)) {
+    if(method==='GET')return trips(required(req),p.split('/').pop());
+    if(method==='POST')return cancel(required(req),p.split('/').pop());
+  }
   if(p==='/api/airports'&&method==='GET') return (await pool.query('SELECT * FROM airport ORDER BY city'))[0];
   if(p==='/api/flights'&&method==='GET') return search(url.searchParams);
   if(/^\/api\/flights\/\d+$/.test(p)&&method==='GET') return detail(p.split('/').pop());
-  if(p==='/api/book'&&method==='POST') return book({id:1},await body(req));
+  if(p==='/api/book'&&method==='POST') return book(required(req),await body(req));
   fail('Page not found.',404);
 }
 const server=http.createServer(async(req,res)=>{

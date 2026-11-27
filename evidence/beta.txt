@@ -1,0 +1,6 @@
+Demo flights and classroom accounts are ready.
+login 200 {"id":1,"email":"customer@flint.example","role":"customer"}
+book 200 {"ref":"305F47BCA6A6"}
+trips/305F47BCA6A6 200 {"ref":"305F47BCA6A6","status":"confirmed","unit_cents":7950,"owner_id":1,"state":"simulated","amount_cents":15900,"leaves_at":"2026-12-04 14:00:00","arrives_at":"2026-12-04 15:00:00","origin":"ABY","destination":"SAV","number":"FL101","passengers":[{"full_name":"River Example","seat_no":3},{"full_name":"Pine Example","seat_no":4}]}
+trips/305F47BCA6A6 200 {"ok":true}
+trips/305F47BCA6A6 200 {"ref":"305F47BCA6A6","status":"cancelled","unit_cents":7950,"owner_id":1,"state":"reversed","amount_cents":15900,"leaves_at":"2026-12-04 14:00:00","arrives_at":"2026-12-04 15:00:00","origin":"ABY","destination":"SAV","number":"FL101","passengers":[{"full_name":"River Example","seat_no":3},{"full_name":"Pine Example","seat_no":4}]}
