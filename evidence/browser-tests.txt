@@ -1,0 +1,2 @@
+Demo flights and classroom accounts are ready.
+T11 PASS: desktop sign-in, two-passenger booking ($159.00), reference lookup, cancellation, admin airport creation. Mobile 390×844: no horizontal overflow and one-passenger confirmation ($79.50).
